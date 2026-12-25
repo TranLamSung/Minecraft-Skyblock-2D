@@ -1,0 +1,6 @@
+{
+  "name": "Skyblock 3D",
+  "description": "Game sinh tồn 3D Voxel Skyblock trên di động với đảo bay, máy farm đá cuội, chế tạo và ngày đêm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
